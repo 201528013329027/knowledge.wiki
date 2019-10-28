@@ -7,7 +7,7 @@
      https://github.com/alibaba/Sentinel/wiki/
 # 四、 SpringBoot源码解析
 ##    1. SpringBoot启动流程解析  
-     [https://www.cnblogs.com/trgl/p/7353782.html](https://www.cnblogs.com/trgl/p/7353782.html)
+     https://www.cnblogs.com/trgl/p/7353782.html
 # 五、 MySQL
 ##    1. 死锁分析  
      加锁处理分析：  
