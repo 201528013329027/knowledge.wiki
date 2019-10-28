@@ -10,11 +10,11 @@
      https://www.cnblogs.com/trgl/p/7353782.html
 # 五、 MySQL
 ##    1. 死锁分析  
-     加锁处理分析：  
+###      加锁处理分析：  
      http://hedengcheng.com/?p=771   
 ***
 
-     update后insert造成死锁原因分析及解决：
+###      update后insert造成死锁原因分析及解决：
      https://www.cnblogs.com/itsharehome/p/10978700.html
 
 
