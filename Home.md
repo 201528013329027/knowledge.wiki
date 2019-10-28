@@ -1,15 +1,15 @@
-1. 零拷贝
+# 1. 零拷贝
    * https://www.jianshu.com/p/f3bea2f6c0b7
-2. Java之SPI机制
+# 2. Java之SPI机制
    * https://www.cnblogs.com/googlemeoften/p/5715262.html
-3. 流控
-   * Sentinel: 分布式系统的流量防卫兵
+# 3. 流控
+   ## * Sentinel: 分布式系统的流量防卫兵
      https://github.com/alibaba/Sentinel/wiki/
-4. SpringBoot源码解析
+# 4. SpringBoot源码解析
    * SpringBoot启动流程解析
      https://www.cnblogs.com/trgl/p/7353782.html
-5. MySQL
-   * 死锁分析  
+# 5. MySQL
+   ## * 死锁分析  
      加锁处理分析：http://hedengcheng.com/?p=771   
      update后insert造成死锁原因分析及解决：https://www.cnblogs.com/itsharehome/p/10978700.html
 
