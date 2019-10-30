@@ -15,4 +15,6 @@
 
      update后insert造成死锁原因分析及解决   https://www.cnblogs.com/itsharehome/p/10978700.html
 
-
+# 六、红黑树
+https://zhuanlan.zhihu.com/p/24367771  
+练习链接：  https://www.cs.usfca.edu/~galles/visualization/RedBlack.html
