@@ -19,6 +19,6 @@
 https://zhuanlan.zhihu.com/p/24367771  
 练习链接：  https://www.cs.usfca.edu/~galles/visualization/RedBlack.html
 
-七、Rediss
+七、Redis
 1.分布式锁   
 [解决redis分布式锁过期时间到了业务没执行完问题](https://blog.csdn.net/belongtocode/article/details/102511520)   
