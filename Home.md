@@ -28,5 +28,5 @@ https://zhuanlan.zhihu.com/p/24367771
 [RocketMQ高级特性总结(事务消息、顺序消息、延迟消息) ](https://blog.csdn.net/hosaos/article/details/100053480)   
 [分布式开放消息系统(RocketMQ)的原理与实践](https://www.cnblogs.com/xuwc/p/9034352.html)   
 
-九、分布式
+# 九、分布式  
 1.设计数据密集型应用
