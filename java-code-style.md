@@ -1,4 +1,4 @@
-# 本节内容更偏向于代码编写风格，比如tab键，行缩进层面，每行代码数量加以约束,可IDE格式化统一风格。
+## 本节内容更偏向于代码编写风格，比如tab键，行缩进层面，每行代码数量加以约束,可IDE格式化统一风格。
 [Google code style](https://github.com/google/styleguide)
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 IDE开发环境插件
